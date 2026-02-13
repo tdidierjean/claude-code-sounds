@@ -10,7 +10,7 @@ Plays a random sound effect when Claude Code finishes responding, using the [Sto
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-code-sounds.git
+git clone https://github.com/tdidierjean/claude-code-sounds.git
 cd claude-code-sounds
 ./install.sh
 ```
